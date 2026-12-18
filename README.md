@@ -66,9 +66,9 @@ Working on Cloud & AI at Microsoft. Curious by nature, and always looking to lea
  
 | Repository | Focus |
 |---|---|
-| [MLDPBS](https://github.com/Aaradhy-Sharma/MLDPBS) | Machine learning based dynamic partitioning buddy system (see Publications) |
-| [deepfake-detection](https://github.com/Aaradhy-Sharma/deepfake-detection) | Deepfake detection |
-| [oran-ts](https://github.com/Aaradhy-Sharma/oran-ts) | Python project |
+| [MLDPBS](https://github.com/Aaradhy-Sharma/MLDPBS) | ML-based dynamic memory allocator for embedded systems; IEEE MCSoC 2024 (see Publications) |
+| [deepfake-detection](https://github.com/Aaradhy-Sharma/deepfake-detection) | Deepfake detection with VGG16 features and k-means clustering |
+| [oran-ts](https://github.com/Aaradhy-Sharma/oran-ts) | RL traffic steering simulator for O-RAN (Q-learning, SARSA, DQN) |
  
 [All public repositories](https://github.com/Aaradhy-Sharma?tab=repositories)
  

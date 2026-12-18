@@ -1,23 +1,5 @@
-<div align="center">
-
-# Aaradhy Sharma
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Algorithms+and+problem+solving;Cloud+%26+AI+at+Microsoft" alt="Typing animation" />
-
-**Hyderabad, India** · **Microsoft, Cloud & AI**
-
-</div>
-
----
-
-## About
-
-Working on Cloud & AI at Microsoft. Curious by nature, and always looking to learn something new.
-
-## Tech Stack
-
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Animated terminal listing the tech stack by category" />
+  <img src="assets/boot.svg" alt="Terminal intro: Aaradhy Sharma, Hyderabad, Cloud & AI at Microsoft, and tech stack by category" />
 </p>
 
 ## Publications

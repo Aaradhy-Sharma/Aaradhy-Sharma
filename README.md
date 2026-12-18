@@ -71,6 +71,42 @@ Working on Cloud & AI at Microsoft. Curious by nature, and always looking to lea
 | [oran-ts](https://github.com/Aaradhy-Sharma/oran-ts) | RL traffic steering simulator for O-RAN (Q-learning, SARSA, DQN) |
  
 [All public repositories](https://github.com/Aaradhy-Sharma?tab=repositories)
+
+## deepdive
+
+```console
+$ deepdive --list
+mldpbs               ML-based dynamic memory allocator for embedded systems
+deepfake-detection   VGG16 and k-means deepfake image detection
+oran-ts              RL traffic steering simulator for O-RAN
+```
+
+<details>
+<summary>$ deepdive mldpbs</summary>
+
+Machine learning based dynamic partitioning buddy system for memory allocation in embedded systems. The repo compares it against Best Fit and First Fit, and against other buddy system variants, with plots for fragmentation and allocation results. Published at MCSoC 2024 (IEEE).
+
+Repo: https://github.com/Aaradhy-Sharma/MLDPBS
+
+</details>
+
+<details>
+<summary>$ deepdive deepfake-detection</summary>
+
+Two approaches to detecting deepfake images. A deep learning model uses a pre-trained VGG16 as a feature extractor with a sigmoid classifier. A clustering method combines VGG16, ResNet50 and InceptionV3 features, reduces them with PCA, then clusters with k-means and DBSCAN.
+
+Repo: https://github.com/Aaradhy-Sharma/deepfake-detection
+
+</details>
+
+<details>
+<summary>$ deepdive oran-ts</summary>
+
+Simulation of traffic steering in Open RAN. Reinforcement learning agents (tabular Q-learning, SARSA, Expected SARSA, N-step SARSA and DQN) are compared with a hysteresis-based baseline on user throughput, base station load and handovers. Includes a Tkinter GUI and a batch runner. Research paper co-authored with Arnab Gain, Iti Saha Misra and Dr. Shankar K. Ghosh.
+
+Repo: https://github.com/Aaradhy-Sharma/oran-ts
+
+</details>
  
 ## GitHub Stats
  

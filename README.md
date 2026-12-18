@@ -14,12 +14,6 @@
 | [deepfake-detection](https://github.com/Aaradhy-Sharma/deepfake-detection) | Deepfake detection with VGG16 features and k-means clustering |
 | [oran-ts](https://github.com/Aaradhy-Sharma/oran-ts) | RL traffic steering simulator for O-RAN (Q-learning, SARSA, DQN) |
 
-[All public repositories](https://github.com/Aaradhy-Sharma?tab=repositories)
-
-<p align="center">
-  <img src="assets/projects.svg" alt="Animated terminal showing deepdive commands for the featured projects" />
-</p>
-
 ## GitHub Stats
 
 <p align="center">
